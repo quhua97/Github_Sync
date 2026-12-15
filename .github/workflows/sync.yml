@@ -184,7 +184,7 @@ jobs:
         if: ${{ needs.discover-repos.outputs.has_gitee == 'true' }}
         uses: trustedinster/sync-release-gitee@v1.3
         continue-on-error: true
-        timeout-minutes: 30
+        timeout-minutes: 300
         with:
           gitee_owner: ${{ needs.discover-repos.outputs.gitee_user }}
           gitee_repo: ${{ matrix.repo }}
